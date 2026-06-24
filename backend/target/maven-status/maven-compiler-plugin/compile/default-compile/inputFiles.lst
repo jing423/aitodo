@@ -1,0 +1,16 @@
+E:\ai-todo\backend\src\main\java\com\demo\todo\controller\AuthController.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\mapper\TodoMapper.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\TodoApplication.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\entity\Todo.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\service\UserService.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\config\JwtAuthenticationFilter.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\util\DbCleaner.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\entity\User.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\mapper\UserMapper.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\service\TodoService.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\util\JwtUtil.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\util\PasswordEncoderUtil.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\controller\TodoController.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\config\DataInitializer.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\config\SecurityConfig.java
+E:\ai-todo\backend\src\main\java\com\demo\todo\util\AiHelper.java
