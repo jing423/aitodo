@@ -36,6 +36,7 @@ frontend/.vite/
 .vscode/
 .idea/
 *.iml
-
+  
+  
 # 环境变量
 application.yml
